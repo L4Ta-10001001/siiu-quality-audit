@@ -1,0 +1,47 @@
+pantalla,viewport,elemento,outline,border,box_shadow,visible,obscured,resultado,2.4.11,observacion,captura,origen
+LOGIN,1920×1080,input#j_username,none 0px,"solid 1px rgb(16,56,87)",none,Sí,No,Cumple,Cumple,El borde cambia de transparente a azul oscuro al enfocar,login_foco_usuario.png,AI01
+LOGIN,1920×1080,input#j_password,none 0px,"solid 1px rgb(16,56,87)",none,Sí,No,Cumple,Cumple,Mismo indicador que el usuario,,AI01
+LOGIN,1920×1080,input[type=submit],none 0px,"solid 1px rgb(16,56,87)",none,Sí,No,Cumple,Cumple,El botón Ingresar también cambia el borde,login_foco_ingresar.png,AI01
+LOGIN,400×767,input#j_username,none 0px,"solid 1px rgb(16,56,87)",none,Sí,No,Cumple,Cumple,Tab hace scroll interno del contenedor y deja el campo en y=502,,AI01
+LOGIN,400×767,input#j_password,none 0px,"solid 1px rgb(16,56,87)",none,Sí,No,Cumple,Cumple,Visible tras Tab; sin overlay,,AI01
+LOGIN,400×767,input[type=submit],none 0px,"solid 1px rgb(16,56,87)",none,Sí,No,Cumple,Cumple,Visible tras Tab,,AI01
+LOGIN,400×767,label[for=showPass],N/A,N/A,N/A,No enfocable,N/A,No aplica,No aplica,El checkbox está display:none; el label no recibe foco (2.1.1/4.1.2),,AI01
+DASHBOARD,1920×1080,H3 Reportes grado,none 0px,none,none,No,No,No cumple,Cumple,2.4.7: el encabezado del PanelMenu no muestra indicador,,AI01
+DASHBOARD,1920×1080,SPAN Estudiantes (submenú),"dotted 1px rgb(73,80,87)",none,none,Sí,No,Cumple,Cumple,"Indicador delgado pero perceptible, medido con Tab",dashboard_foco_menu.png,AI01
+DASHBOARD,1920×1080,BUTTON Ver Carnet,none 0px,none,"rgb(194,224,168) 0 0 0 3.2px",Sí,No,Cumple,Cumple,Indicador por sombra,,AI01
+DASHBOARD,1920×1080,Enlaces de contacto y redes,"auto 1px rgb(16,16,16)",none,none,Sí,No,Cumple,Cumple,Outline nativo del navegador,,AI01
+DASHBOARD,400×767,H3 Datos estudiante,none 0px,none,none,Sí (x=-272),No,No cumple,Cumple,2.4.7/2.4.3: el foco queda fuera de pantalla; no hay overlay que lo cubra,,AI01
+DASHBOARD,400×767,I.pi-bars (hamburguesa),N/A,N/A,N/A,No enfocable,N/A,No cumple,No aplica,"2.1.1: solo onclick, sin tabindex ni teclado",,AI01
+DASHBOARD,400×767,15 controles recorridos,varios,varios,varios,Sí/No,No,Cumple,Cumple,elementFromPoint: 0 cubiertos; 6 quedan fuera del viewport por el panel cerrado,,AI01
+T1,1920×1080,A de migas (icono),none 0px,none,none,No,No,No cumple,Cumple,2.4.7: enlace sin foco visible,t1_foco_migas.png,AI01
+T1,1920×1080,A Ver calificaciones,"auto 1px rgb(16,16,16)",none,none,Sí,No,Cumple,Cumple,Outline nativo,,AI01
+T1,1920×1080,BUTTON Regresar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,Sombra azul de PrimeFaces,t1_foco_regresar.png,AI01
+T1,1920×1080,A Previous/Next Page,none 0px,none,none,No enfocable,N/A,No aplica,No aplica,"Paginación deshabilitada (1-6 de 6), tabindex=-1",,AI01
+T1,400×767,A de migas (icono),none 0px,none,none,No,No,No cumple,Cumple,Mismo patrón que en escritorio,,AI01
+T1,400×767,A Ver calificaciones,"auto 1px rgb(16,16,16)",none,none,Sí,No,Cumple,Cumple,,,AI01
+T1,400×767,BUTTON Regresar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T1,400×767,10 controles recorridos,varios,varios,varios,Sí,No,Cumple,Cumple,0 cubiertos y 0 fuera del viewport,,AI01
+T2,1920×1080,A de migas (icono),none 0px,none,none,No,No,No cumple,Cumple,2.4.7: enlace sin foco visible,,AI01
+T2,1920×1080,SELECT Carrera,"auto 1px rgb(16,16,16)",none,none,Sí,No,Cumple,Cumple,Outline nativo,t2_foco_select.png,AI01
+T2,1920×1080,BUTTON Buscar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,t2_foco_buscar.png,AI01
+T2,1920×1080,BUTTON Limpiar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T2,1920×1080,BUTTON Regresar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,t2_foco_regresar.png,AI01
+T2,1920×1080,BUTTON Imprimir,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,t2_foco_imprimir.png,AI01
+T2,1920×1080,A Next Page (habilitado),none 0px,none,"rgb(166,213,250) 0 0 0 3.2px",Sí,No,Cumple,Cumple,La paginación habilitada sí muestra sombra; Previous está deshabilitado,,AI01
+T2,1920×1080,13 controles recorridos,varios,varios,varios,Sí,No,Cumple,Cumple,elementFromPoint: 0 cubiertos,,AI01
+T2,400×767,A de migas (icono),none 0px,none,none,No,No,No cumple,Cumple,,,AI01
+T2,400×767,SELECT Carrera,"auto 1px rgb(16,16,16)",none,none,Sí,No,Cumple,Cumple,,,AI01
+T2,400×767,BUTTON Buscar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T2,400×767,BUTTON Limpiar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T2,400×767,BUTTON Regresar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T2,400×767,BUTTON Imprimir,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T2,400×767,A Next Page (habilitado),none 0px,none,"rgb(166,213,250) 0 0 0 3.2px",Sí,No,Cumple,Cumple,,,AI01
+T2,400×767,14 controles recorridos,varios,varios,varios,Sí,No,Cumple,Cumple,0 cubiertos y 0 fuera del viewport,,AI01
+T3,1920×1080,A de migas (icono),none 0px,none,none,No,No,No cumple,Cumple,,,AI01
+T3,1920×1080,BUTTON Regresar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,t3_foco_regresar.png,AI01
+T3,1920×1080,A Next Page (habilitado),none 0px,none,"rgb(166,213,250) 0 0 0 3.2px",Sí,No,Cumple,Cumple,Previous deshabilitado; Next habilitado,t3_foco_paginacion_siguiente.png,AI01
+T3,1920×1080,9 controles recorridos,varios,varios,varios,Sí,No,Cumple,Cumple,elementFromPoint: 0 cubiertos,,AI01
+T3,400×767,A de migas (icono),none 0px,none,none,No,No,No cumple,Cumple,,,AI01
+T3,400×767,BUTTON Regresar,none 0px,none,"rgb(166,213,250) 0 0 0 2.56px",Sí,No,Cumple,Cumple,,,AI01
+T3,400×767,A Next Page (habilitado),none 0px,none,"rgb(166,213,250) 0 0 0 3.2px",Sí,No,Cumple,Cumple,,,AI01
+T3,400×767,9 controles recorridos,varios,varios,varios,Sí,No,Cumple,Cumple,0 cubiertos y 0 fuera del viewport,,AI01

@@ -1,0 +1,2 @@
+# SEC-01 — privacidad
+Observación humana: interfaz de búsqueda presentó datos personales de terceros. Evidencia redactada: evidencias/capturas_anonimizadas/privacidad_panel_redactado.png. No se confirma acceso no autorizado a notas. No repetir búsqueda ni acceder a terceros. Solicitar revisión institucional de roles, minimización y autorización en servidor. Prioridad alta potencial; probabilidad sin determinar.

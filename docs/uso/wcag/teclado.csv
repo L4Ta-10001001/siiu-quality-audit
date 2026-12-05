@@ -1,0 +1,18 @@
+paso,tecla,elemento,rol,texto,resultado,observacion,origen,clasificacion
+1,Tab (×9),"Enlaces de contacto, Ver Carnet y redes del pie",link/button,"Email, Página WEB, Soporte, Ver Carnet, Facebook, X, Instagram, Youtube, Web Institucional",Foco visible,"El recorrido empieza por contacto y pie, no por el menú principal",AI01,MEASURED
+2,Tab (×14 acumulados),H3 Reportes grado,tab,Reportes grado,Foco NO visible,"outline none 0px; box-shadow none",AI01,MEASURED
+3,Enter,H3 Reportes grado,tab,Reportes grado,Submenú expandido,"Los hijos del panel aparecen en el DOM",AI01,MEASURED
+4,Tab,SPAN Estudiantes,menuitem,Estudiantes,Foco visible (dotted 1px),Primer ítem del submenú,AI01,MEASURED
+5,ArrowDown (×N),SPAN del submenú,menuitem,"Carnet, Carga de paralelos, …, Historial académico",Foco visible,Las flechas mueven el foco; no activan el ítem,AI01,MEASURED
+6,Enter,SPAN Historial académico,menuitem,Historial académico,Pantalla de historial abierta,Se listan las carreras del estudiante,AI01,MEASURED
+7,Tab (×7),A Calificaciones (fila Sistemas),link,Calificaciones,Foco visible (auto 1px),"Fila SISTEMAS DE INFORMACION (R)",AI01,MEASURED
+8,Enter,A Calificaciones,link,Calificaciones,Lista de períodos abierta,10 períodos listados,AI01,MEASURED
+9,Tab (×3),A Ver calificaciones 2026-2027,link,Ver calificaciones,Foco visible (auto 1px),Primer período de la lista,AI01,MEASURED
+10,Enter,A Ver calificaciones 2026-2027,link,Ver calificaciones,T1 completada: tabla de 6 filas × 15 columnas,Sin clic de ratón ni URL directa,AI01,MEASURED
+11,Enter,BUTTON Buscar (sin carrera),button,Buscar,Mensaje de validación visible,"El foco permanece en frmHorario:btnBuscar; el mensaje no tiene role=alert ni aria-live",AI01,MEASURED
+12,Tab + Enter,A Next Page (habilitado),link,Next Page,Página 2: 11-11 de 11,"La paginación de T2 responde a Enter; después el enlace queda deshabilitado",AI01,MEASURED
+13,Tab,A Next Page (T3),link,Next Page,Foco visible (sombra 3.2 px),Next habilitado; Previous deshabilitado en la página 1,AI01,MEASURED
+14,Tab (×3) desde el inicio,INPUT#j_username / INPUT#j_password / INPUT[type=submit],textbox/password/button,"Usuario, Contraseña, Ingresar",Foco visible (borde 1px),"En 400×767 el Tab hace scroll interno y revela el formulario oculto",AI01,MEASURED
+15,Enter (observación humana),Formularios del SIIU,form,"—",PARCIAL,"P01 reportó problemas con Enter; AI01 reprodujo que Enter sí activa Buscar en T2 y la paginación, pero no probó todos los formularios",HUMAN_REPORTED + AI01,HUMAN_REPORTED
+16,Foco (observación humana),Indicador de foco,,"blanco y delgado",PARCIAL,"No se observó un indicador blanco: hay outline none en migas/H3, dotted 1px en submenú y sombra azul en botones; el problema real es la ausencia o delgadez",HUMAN_REPORTED + AI01,HUMAN_REPORTED
+17,Regresar (observación humana),Navegación de reportes,button,Regresar,Dependencia confirmada,"P01 dependió de Regresar; AI01 observó una vez que Regresar desde T2 llevó a 403.xhtml (Acceso Restringido)",HUMAN_REPORTED + AI01,HUMAN_REPORTED

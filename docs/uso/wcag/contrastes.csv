@@ -1,0 +1,20 @@
+pantalla,viewport,elemento,texto,fg,bg,font_px,peso,umbral,ratio,resultado,clasificacion,observacion
+LOGIN,1920×1080,input#j_username::placeholder,nick de correo,"rgb(145,153,160)","rgb(212,212,212)",16,400,4.5,1.95,No cumple,MEASURED,"Texto de ayuda casi invisible"
+LOGIN,1920×1080,input#j_password::placeholder,contraseña de correo,"rgb(145,153,160)","rgb(212,212,212)",16,400,4.5,1.95,No cumple,MEASURED,
+LOGIN,1920×1080,input#j_username,texto introducido,"rgb(0,0,0)","rgb(212,212,212)",16,400,4.5,14.17,Cumple,MEASURED,
+LOGIN,1920×1080,input[type=submit],Ingresar,"rgb(255,255,255)","rgb(16,56,87)",16,400,4.5,12.17,Cumple,MEASURED,
+DASHBOARD,1920×1080,li > div.box-button > a > span,Email,"rgb(173,153,69)","rgb(255,255,255)",16,400,4.5,4.30,No cumple,MEASURED,"Lighthouse marcó 2 nodos; la medición DOM encontró 3"
+DASHBOARD,1920×1080,li > div.box-button > a > span,Página WEB,"rgb(173,153,69)","rgb(255,255,255)",16,400,4.5,4.30,No cumple,MEASURED,
+DASHBOARD,1920×1080,li > div.box-button > a > span,Soporte,"rgb(173,153,69)","rgb(255,255,255)",16,400,4.5,4.30,No cumple,MEASURED,
+T1 (lista de períodos),1920×1080,a[id$=cmdlVerNotas],Ver calificaciones (10 instancias),"rgb(33,150,243)","rgb(255,255,255)",12.8,400,4.5,3.12,No cumple,MEASURED,"No detectado por Lighthouse porque auditó la tabla final"
+T1 (tabla final),1920×1080,span.ui-column-title,Encabezados de columna,"rgb(73,80,87)","rgb(248,249,250)",12.8,700,4.5,7.76,Cumple,MEASURED,"15 instancias"
+T1 (tabla final),1920×1080,span.ui-column-title,Celdas de texto,"rgb(73,80,87)","rgb(255,255,255)",12.8,400,4.5,8.18,Cumple,MEASURED,"90 instancias"
+T2,1920×1080,span.ui-paginator-current,1-10 de 11,"rgb(108,117,125)","rgb(255,255,255)",12.8,400,4.5,4.69,Cumple,MEASURED,"Pasa por poco; mismo tono en los iconos del paginador"
+T2,1920×1080,span.ui-column-title,Horario académico / encabezados,"rgb(73,80,87)","rgb(248,249,250)",12.8,700,4.5,7.76,Cumple,MEASURED,
+T2,1920×1080,span.ui-column-title,Celdas de la grilla,"rgb(73,80,87)","rgb(255,255,255)",12.8,400,4.5,8.18,Cumple,MEASURED,
+T2,1920×1080,#mensajeGlobal,Seleccione una Carrera para continuar.,"rgb(0,0,0)","rgb(255,255,255)",16,400,4.5,21.00,Cumple,MEASURED,
+T2,1920×1080,span.ui-button-text,Buscar / Limpiar,"rgb(51,51,51)","rgb(245,245,245)",12.8,400,4.5,11.59,Cumple,MEASURED,
+T3,1920×1080,span.ui-paginator-current,1-35 de 49,"rgb(108,117,125)","rgb(255,255,255)",12.8,400,4.5,4.69,Cumple,MEASURED,"Pasa por poco"
+T3,1920×1080,span.ui-icon-seek-prev / seek-next,Iconos del paginador,"rgb(108,117,125)","rgb(255,255,255)",16,400,4.5,4.69,Cumple,MEASURED,"Texto/icono no textual: umbral 3:1; cumple con 4,69"
+T3,1920×1080,span.ui-column-title,Encabezados de columna,"rgb(73,80,87)","rgb(248,249,250)",12.8,700,4.5,7.76,Cumple,MEASURED,
+T3,1920×1080,td.ui-state-default,Celdas de texto,"rgb(73,80,87)","rgb(255,255,255)",12.8,400,4.5,8.18,Cumple,MEASURED,"490 instancias"

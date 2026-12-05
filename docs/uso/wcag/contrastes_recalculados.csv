@@ -1,0 +1,20 @@
+pantalla,viewport,elemento,texto,fg,bg,font_px,peso,umbral,ratio,resultado,clasificacion,observacion,ratio_recalculado,nota_revision
+LOGIN,1920×1080,input#j_username::placeholder,nick de correo,"rgb(145,153,160)","rgb(212,212,212)",16,400,4.5,1.95,No cumple,MEASURED,Texto de ayuda casi invisible,1.95,Cálculo sobre RGB registrados.
+LOGIN,1920×1080,input#j_password::placeholder,contraseña de correo,"rgb(145,153,160)","rgb(212,212,212)",16,400,4.5,1.95,No cumple,MEASURED,,1.95,Cálculo sobre RGB registrados.
+LOGIN,1920×1080,input#j_username,texto introducido,"rgb(0,0,0)","rgb(212,212,212)",16,400,4.5,14.17,Cumple,MEASURED,,14.17,Cálculo sobre RGB registrados.
+LOGIN,1920×1080,input[type=submit],Ingresar,"rgb(255,255,255)","rgb(16,56,87)",16,400,4.5,12.17,Cumple,MEASURED,,12.17,Cálculo sobre RGB registrados.
+DASHBOARD,1920×1080,li > div.box-button > a > span,Email,"rgb(173,153,69)","rgb(255,255,255)",16,400,4.5,4.30,No cumple,MEASURED,Lighthouse marcó 2 nodos; la medición DOM encontró 3,2.83,Solo válido si los colores registrados son efectivos; fondo del dashboard requiere verificar.
+DASHBOARD,1920×1080,li > div.box-button > a > span,Página WEB,"rgb(173,153,69)","rgb(255,255,255)",16,400,4.5,4.30,No cumple,MEASURED,,2.83,Solo válido si los colores registrados son efectivos; fondo del dashboard requiere verificar.
+DASHBOARD,1920×1080,li > div.box-button > a > span,Soporte,"rgb(173,153,69)","rgb(255,255,255)",16,400,4.5,4.30,No cumple,MEASURED,,2.83,Solo válido si los colores registrados son efectivos; fondo del dashboard requiere verificar.
+T1 (lista de períodos),1920×1080,a[id$=cmdlVerNotas],Ver calificaciones (10 instancias),"rgb(33,150,243)","rgb(255,255,255)",12.8,400,4.5,3.12,No cumple,MEASURED,No detectado por Lighthouse porque auditó la tabla final,3.12,Cálculo sobre RGB registrados.
+T1 (tabla final),1920×1080,span.ui-column-title,Encabezados de columna,"rgb(73,80,87)","rgb(248,249,250)",12.8,700,4.5,7.76,Cumple,MEASURED,15 instancias,7.76,Cálculo sobre RGB registrados.
+T1 (tabla final),1920×1080,span.ui-column-title,Celdas de texto,"rgb(73,80,87)","rgb(255,255,255)",12.8,400,4.5,8.18,Cumple,MEASURED,90 instancias,8.18,Cálculo sobre RGB registrados.
+T2,1920×1080,span.ui-paginator-current,1-10 de 11,"rgb(108,117,125)","rgb(255,255,255)",12.8,400,4.5,4.69,Cumple,MEASURED,Pasa por poco; mismo tono en los iconos del paginador,4.69,Cálculo sobre RGB registrados.
+T2,1920×1080,span.ui-column-title,Horario académico / encabezados,"rgb(73,80,87)","rgb(248,249,250)",12.8,700,4.5,7.76,Cumple,MEASURED,,7.76,Cálculo sobre RGB registrados.
+T2,1920×1080,span.ui-column-title,Celdas de la grilla,"rgb(73,80,87)","rgb(255,255,255)",12.8,400,4.5,8.18,Cumple,MEASURED,,8.18,Cálculo sobre RGB registrados.
+T2,1920×1080,#mensajeGlobal,Seleccione una Carrera para continuar.,"rgb(0,0,0)","rgb(255,255,255)",16,400,4.5,21.00,Cumple,MEASURED,,21.00,Cálculo sobre RGB registrados.
+T2,1920×1080,span.ui-button-text,Buscar / Limpiar,"rgb(51,51,51)","rgb(245,245,245)",12.8,400,4.5,11.59,Cumple,MEASURED,,11.59,Cálculo sobre RGB registrados.
+T3,1920×1080,span.ui-paginator-current,1-35 de 49,"rgb(108,117,125)","rgb(255,255,255)",12.8,400,4.5,4.69,Cumple,MEASURED,Pasa por poco,4.69,Cálculo sobre RGB registrados.
+T3,1920×1080,span.ui-icon-seek-prev / seek-next,Iconos del paginador,"rgb(108,117,125)","rgb(255,255,255)",16,400,4.5,4.69,Cumple,MEASURED,"Texto/icono no textual: umbral 3:1; cumple con 4,69",4.69,Cálculo sobre RGB registrados.
+T3,1920×1080,span.ui-column-title,Encabezados de columna,"rgb(73,80,87)","rgb(248,249,250)",12.8,700,4.5,7.76,Cumple,MEASURED,,7.76,Cálculo sobre RGB registrados.
+T3,1920×1080,td.ui-state-default,Celdas de texto,"rgb(73,80,87)","rgb(255,255,255)",12.8,400,4.5,8.18,Cumple,MEASURED,490 instancias,8.18,Cálculo sobre RGB registrados.

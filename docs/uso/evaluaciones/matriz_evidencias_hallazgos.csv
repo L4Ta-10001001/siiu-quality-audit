@@ -1,0 +1,16 @@
+problema_id,captura_en_evidencias/capturas_anonimizadas,estado_evidencia
+UP-01,t1_calificaciones_tabla.png,Captura directa
+UP-02,t1_calificaciones_tabla.png,Captura directa
+UP-03,t2_horario_tabla.png,Captura directa
+UP-04,t2_horario_tabla.png,Revisar texto en captura; registro técnico
+UP-05,t2_foco_select.png,Parcial: selector visible; secuencia en recorridos.csv
+UP-06,t2_mensaje_validacion.png,Captura y matriz WCAG
+UP-07,humano_menu_reportes.png,Parcial: menú y recorrido técnico
+UP-08,t3_cabecera_tabla.png; t3_paginacion_promedio.png,Capturas parciales; registro técnico
+UP-09,t2_horario_tabla.png,Captura directa
+UP-10,,Pendiente de captura específica; registro descriptivo
+UP-11,,Pendiente de evidencia anonimizada específica; registro descriptivo
+UP-12,humano_menu_reportes.png,Captura directa
+UP-13,dashboard_foco_menu.png; t1_foco_migas.png,Capturas y teclado.csv/foco.csv
+UP-14,humano_error_retroceso.png,Captura humana; repetición técnica no reprodujo exactamente el error
+UP-15,,Pendiente de captura específica; registro descriptivo

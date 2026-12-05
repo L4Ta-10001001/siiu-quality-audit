@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+_originales_sensibles/
+inputs/
+*raw*.json
+*raw*.html
+lighthouse_*.json
+*.zip
+.DS_Store

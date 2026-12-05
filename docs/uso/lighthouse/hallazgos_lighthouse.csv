@@ -1,0 +1,21 @@
+pantalla,audit_id,criterio_wcag,titulo,selectores,recomendacion,clasificacion
+LOGIN,heading-order,1.3.1,Heading elements are not in a sequentially-descending order,div.container-fluid > div.row > div.col-md-4 > h4,"Reordenar la jerarquía: H1 «SIIU» → H2 «Iniciar sesión»; usar H3/H4 solo dentro de una sección.",MEASURED
+LOGIN,html-has-lang,3.1.1,`<html>` element does not have a `[lang]` attribute,html.js,"Añadir lang=""es-EC"" al elemento html.",MEASURED
+LOGIN,image-alt,1.1.1,Image elements do not have `[alt]` attributes,div.container-fluid > div.row > div.col-md-4 > img,"Añadir un alt descriptivo al logo o marcarlo decorativo si existe texto equivalente.",MEASURED
+LOGIN,landmark-one-main,1.3.1 / 2.4.1,Document does not have a main landmark.,html.js,"Envolver el contenido principal en <main>; mantener cabecera y pie fuera del landmark.",MEASURED
+DASHBOARD,color-contrast,1.4.3,Background and foreground colors do not have a sufficient contrast ratio.,li > div.box-button > a > span | li > div.box-button > a > span | li > div.box-button > a > span,"Oscurecer el color de los enlaces dorados hasta ≥4,5:1 sobre blanco.",MEASURED
+DASHBOARD,document-title,2.4.2,Document doesn't have a `<title>` element,html,"Añadir un <title> único y descriptivo por pantalla.",MEASURED
+DASHBOARD,html-has-lang,3.1.1,`<html>` element does not have a `[lang]` attribute,html,"Añadir lang=""es-EC"" al elemento html.",MEASURED
+DASHBOARD,landmark-one-main,1.3.1 / 2.4.1,Document does not have a main landmark.,html,"Envolver el contenido principal en <main>.",MEASURED
+T1,document-title,2.4.2,Document doesn't have a `<title>` element,html,"Añadir un <title> único y descriptivo por pantalla.",MEASURED
+T1,html-has-lang,3.1.1,`<html>` element does not have a `[lang]` attribute,html,"Añadir lang=""es-EC"" al elemento html.",MEASURED
+T1,link-name,2.4.4,Links do not have a discernible name,nav#frmVerNotas:j_idt45 > ol.ui-breadcrumb-items > li > a.ui-menuitem-link,"Añadir texto visible o aria-label al enlace icon-only de migas.",MEASURED
+T1,landmark-one-main,1.3.1 / 2.4.1,Document does not have a main landmark.,html,"Envolver el contenido principal en <main>.",MEASURED
+T2,document-title,2.4.2,Document doesn't have a `<title>` element,html,"Añadir un <title> único y descriptivo por pantalla.",MEASURED
+T2,html-has-lang,3.1.1,`<html>` element does not have a `[lang]` attribute,html,"Añadir lang=""es-EC"" al elemento html.",MEASURED
+T2,link-name,2.4.4,Links do not have a discernible name,nav#frmHorario:j_idt45 > ol.ui-breadcrumb-items > li > a.ui-menuitem-link,"Añadir texto visible o aria-label al enlace icon-only de migas.",MEASURED
+T2,landmark-one-main,1.3.1 / 2.4.1,Document does not have a main landmark.,html,"Envolver el contenido principal en <main>.",MEASURED
+T3,document-title,2.4.2,Document doesn't have a `<title>` element,html,"Añadir un <title> único y descriptivo por pantalla.",MEASURED
+T3,html-has-lang,3.1.1,`<html>` element does not have a `[lang]` attribute,html,"Añadir lang=""es-EC"" al elemento html.",MEASURED
+T3,link-name,2.4.4,Links do not have a discernible name,nav#frmRecordAcademico:j_idt45 > ol.ui-breadcrumb-items > li > a.ui-menuitem-link,"Añadir texto visible o aria-label al enlace icon-only de migas.",MEASURED
+T3,landmark-one-main,1.3.1 / 2.4.1,Document does not have a main landmark.,html,"Envolver el contenido principal en <main>.",MEASURED

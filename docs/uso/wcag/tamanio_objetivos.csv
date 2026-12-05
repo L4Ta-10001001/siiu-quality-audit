@@ -1,0 +1,50 @@
+pantalla,viewport,elemento,texto,w_css,h_css,minimo,separacion_min_css,excepcion,resultado,observacion
+LOGIN,1920×1080,input#j_username,,379.2,54,24×24,26,Tamaño suficiente,Cumple,
+LOGIN,1920×1080,input#j_password,,379.2,54,24×24,24,Tamaño suficiente,Cumple,
+LOGIN,1920×1080,input[type=submit],Ingresar,379.2,44,24×24,40,Tamaño suficiente,Cumple,
+LOGIN,1920×1080,label[for=showPass] (ojo),ver contraseña,15,37.5,24×24,0,Sin excepción,No cumple,"15 px de ancho y pegado al campo de contraseña; no hay separación de 24 px"
+LOGIN,400×767,input#j_username,,248.9,54,24×24,24,Tamaño suficiente,Cumple,
+LOGIN,400×767,input#j_password,,248.9,54,24×24,0,Tamaño suficiente,Cumple,"Grande, aunque el ojo esté pegado"
+LOGIN,400×767,input[type=submit],Ingresar,248.9,44,24×24,40,Tamaño suficiente,Cumple,
+LOGIN,400×767,label[for=showPass] (ojo),ver contraseña,15,37.5,24×24,0,Sin excepción,No cumple,"Mismo tamaño que en escritorio"
+LOGIN,400×767,div.openForm,INGRESAR,179.5,40,24×24,273.9,Tamaño suficiente,Cumple,"Tamaño correcto, pero es un div con onclick, sin tabindex ni role (2.1.1/4.1.2)"
+DASHBOARD,1920×1080,H3 del PanelMenu (×5),Datos estudiante…,264,44.8,24×24,1,Tamaño suficiente,Cumple,"El área enfocable es el H3 completo"
+DASHBOARD,1920×1080,A del submenú (×14),Estudiantes…,242,42.6,24×24,1,Tamaño suficiente,Cumple,"Los ítems del submenú miden 42,6 px de alto"
+DASHBOARD,1920×1080,A Cerrar sesión,,27.2,19.2,24×24,>24,Espaciado,Cumple (excepción),"Objetivo aislado en la cabecera; el texto Usuario no es interactivo"
+DASHBOARD,1920×1080,Iconos sociales (×5),,36.5/32,17,24×24,0,Sin excepción,No cumple,"Cinco enlaces del pie, pegados entre sí"
+DASHBOARD,400×767,H3 del PanelMenu (×5),Datos estudiante…,264,44.8,24×24,1,Tamaño suficiente,Cumple,"El tamaño cumple, pero el panel está fuera del viewport (2.4.3/2.4.7)"
+DASHBOARD,400×767,A Cerrar sesión,,27,19,24×24,>24,Espaciado,Cumple (excepción),"Objetivo aislado"
+DASHBOARD,400×767,Iconos sociales (×5),,20/17,17,24×24,0,Sin excepción,No cumple,"Se reducen respecto de escritorio"
+T1 (lista de períodos),1920×1080,A Ver calificaciones (×10),Ver calificaciones,98.9,15,24×24,76,Espaciado,Cumple (excepción),"15 px de alto, pero separación vertical de 76 px entre enlaces"
+T1 (lista de períodos),1920×1080,A de migas (icono),,16,16,24×24,28.8,Espaciado,Cumple (excepción),"Icono pequeño; el siguiente objetivo está a 28,8 px"
+T1 (tabla final),1920×1080,BUTTON Regresar,Regresar,88.6,35,24×24,186.9,Tamaño suficiente,Cumple,
+T1 (tabla final),1920×1080,A Previous/Next Page,,29.3,29.3,24×24,82.8,Tamaño suficiente,Cumple,"Paginación deshabilitada (1-6 de 6); el tamaño cumple"
+T1 (tabla final),1920×1080,Iconos sociales (×5),,36.5/32,17,24×24,0,Sin excepción,No cumple,"Pie de página"
+T1 (tabla final),400×767,A Ver calificaciones (×10),Ver calificaciones,98.9,15,24×24,76,Espaciado,Cumple (excepción),"Misma lista que en escritorio"
+T1 (tabla final),400×767,BUTTON Regresar,Regresar,88.6,35,24×24,186.9,Tamaño suficiente,Cumple,
+T1 (tabla final),400×767,A de migas (icono),,16,16,24×24,28.8,Espaciado,Cumple (excepción),
+T1 (tabla final),400×767,Iconos sociales (×5),,19/15,17,24×24,0,Sin excepción,No cumple,
+T2,1920×1080,SELECT Carrera,SELECCIONE…,311.7,19,24×24,75.8,Espaciado,Cumple (excepción),"19 px de alto, pero sin objetivo a menos de 24 px; el círculo de 24 px no intersecta otro objetivo"
+T2,1920×1080,BUTTON Buscar,Buscar,75.8,35,24×24,10,Tamaño suficiente,Cumple,
+T2,1920×1080,BUTTON Limpiar,Limpiar,78,35,24×24,10,Tamaño suficiente,Cumple,
+T2,1920×1080,BUTTON Regresar,Regresar,88.6,35,24×24,10,Tamaño suficiente,Cumple,
+T2,1920×1080,BUTTON Imprimir,Imprimir,82.2,35,24×24,10,Tamaño suficiente,Cumple,
+T2,1920×1080,A Previous/Next Page,,29.3,29.3,24×24,68.5,Tamaño suficiente,Cumple,"Previous deshabilitado; Next habilitado en la segunda página"
+T2,1920×1080,A de migas (icono),,16,16,24×24,28.8,Espaciado,Cumple (excepción),
+T2,1920×1080,Iconos sociales (×5),,36.5/32,17,24×24,0,Sin excepción,No cumple,
+T2,400×767,SELECT Carrera,SISTEMAS…,351,19,24×24,75.8,Espaciado,Cumple (excepción),"19 px de alto; separación suficiente"
+T2,400×767,BUTTON Buscar,Buscar,75.8,35,24×24,10,Tamaño suficiente,Cumple,
+T2,400×767,BUTTON Limpiar,Limpiar,78,35,24×24,10,Tamaño suficiente,Cumple,
+T2,400×767,BUTTON Regresar,Regresar,88.6,35,24×24,10,Tamaño suficiente,Cumple,
+T2,400×767,BUTTON Imprimir,Imprimir,82.2,35,24×24,10,Tamaño suficiente,Cumple,
+T2,400×767,A Previous/Next Page,,29.3,29.3,24×24,51.5,Tamaño suficiente,Cumple,
+T2,400×767,A de migas (icono),,16,16,24×24,28.8,Espaciado,Cumple (excepción),
+T2,400×767,Iconos sociales (×5),,17.4/15.2,9,24×24,0,Sin excepción,No cumple,"Se reducen a 9 px de alto en la vista estrecha"
+T3,1920×1080,A Previous/Next Page,,29.3,29.3,24×24,82.8,Tamaño suficiente,Cumple,"Previous deshabilitado; Next habilitado"
+T3,1920×1080,BUTTON Regresar,Regresar,88.6,35,24×24,781.3,Tamaño suficiente,Cumple,
+T3,1920×1080,A de migas (icono),,16,16,24×24,28.8,Espaciado,Cumple (excepción),
+T3,1920×1080,Iconos sociales (×5),,36.5/32,17,24×24,0,Sin excepción,No cumple,
+T3,400×767,A Previous/Next Page,,29.3,29.3,24×24,82.8,Tamaño suficiente,Cumple,
+T3,400×767,BUTTON Regresar,Regresar,88.6,35,24×24,38.7,Tamaño suficiente,Cumple,
+T3,400×767,A de migas (icono),,16,16,24×24,28.8,Espaciado,Cumple (excepción),
+T3,400×767,Iconos sociales (×5),,19/15,14,24×24,0,Sin excepción,No cumple,

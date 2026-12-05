@@ -1,0 +1,23 @@
+run_id,tarea,paso,accion,ms
+AI01-T1-R1,T1,1,desplegar Reportes grado,716
+AI01-T1-R1,T1,2,abrir Historial académico,1916
+AI01-T1-R1,T1,3,abrir Calificaciones de Sistemas,2060
+AI01-T1-R1,T1,4,ver calificaciones 2026-2027,2217
+AI01-T1-R2,T1,1,desplegar Reportes grado,914
+AI01-T1-R2,T1,2,abrir Historial académico,2065
+AI01-T1-R2,T1,3,abrir Calificaciones de Sistemas,1631
+AI01-T1-R2,T1,4,ver calificaciones 2026-2027,1622
+AI01-T2-R1,T2,1,desplegar Reportes grado,769
+AI01-T2-R1,T2,2,abrir Horario matrícula vigente,2729
+AI01-T2-R1,T2,3,seleccionar carrera Sistemas,563
+AI01-T2-R1,T2,4,pulsar Buscar,999
+AI01-T2-R2,T2,1,desplegar Reportes grado,704
+AI01-T2-R2,T2,2,abrir Horario matrícula vigente,2615
+AI01-T2-R2,T2,3,seleccionar carrera Sistemas,562
+AI01-T2-R2,T2,4,pulsar Buscar,1205
+AI01-T3-R1,T3,1,desplegar Reportes grado,691
+AI01-T3-R1,T3,2,abrir Historial académico,2359
+AI01-T3-R1,T3,3,abrir Récord académico,2077
+AI01-T3-R2,T3,1,desplegar Reportes grado,698
+AI01-T3-R2,T3,2,abrir Historial académico,2163
+AI01-T3-R2,T3,3,abrir Récord académico,2400

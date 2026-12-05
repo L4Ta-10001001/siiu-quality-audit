@@ -1,0 +1,10 @@
+pantalla,viewport,src,rol,alt,aria_label,nombre_accesible,funcion,alternativa,resultado,observacion
+LOGIN,1920×1080,sello_400.png,,—,—,—,"Logo institucional","Universidad Central del Ecuador","No cumple","Imagen de 185×185 sin alt; Lighthouse image-alt"
+LOGIN,400×767,sello_400.png,,—,—,—,"Logo institucional","Universidad Central del Ecuador","No cumple","Mismo DOM que en escritorio"
+DASHBOARD,1920×1080,sello_400.png,,U.C.E,—,U.C.E,"Logo institucional","Universidad Central del Ecuador","Cumple","Alt genérico pero presente"
+DASHBOARD,1920×1080,siiu.png,,U.C.E,—,U.C.E,"Logo SIIU","Universidad Central del Ecuador","Cumple","Alt genérico pero presente"
+DASHBOARD,1920×1080,carnet_logo.png,,U.C.E,—,U.C.E,"Logo del carnet","Carnet institucional","Cumple","Alt genérico pero presente"
+DASHBOARD,1920×1080,imágenes decorativas (×2),,alt="" vacío,—,ninguno,"Decorativa","N/A","Cumple","Correctamente marcadas como decorativas"
+T1,1920×1080,—,—,—,—,—,"Sin imágenes de contenido","N/A","Cumple","El reporte usa texto, CSS e iconos de fuente"
+T2,1920×1080,—,—,—,—,—,"Sin imágenes de contenido","N/A","Cumple","El reporte usa texto, CSS e iconos de fuente"
+T3,1920×1080,—,—,—,—,—,"Sin imágenes de contenido","N/A","Cumple","El reporte usa texto, CSS e iconos de fuente"
